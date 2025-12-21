@@ -1,0 +1,42 @@
+{
+    "users": [
+        {
+            "username": "rajesh",
+            "password": "1234",
+            "mobile": 9842765432
+        },
+        {
+            "username": "ramkumar",
+            "password": "ram1234",
+            "mobile": 12345
+        },
+        {
+            "username": "ramesh",
+            "password": "ramesh12"
+        },
+        {
+            "username": "arun",
+            "password": "arun123"
+        },
+        {
+            "username": "khan",
+            "password": "khan123"
+        },
+        {
+            "username": "thiran",
+            "password": "thiran123"
+        },
+        {
+            "username": "mohan",
+            "password": "mohan123"
+        },
+        {
+            "username": "mohanlal",
+            "password": "mohanlal"
+        },
+        {
+            "username": "lilly",
+            "password": "lilly123"
+        }
+    ]
+}

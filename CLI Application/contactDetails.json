@@ -1,0 +1,45 @@
+{
+    "rajesh": {
+        "contacts": [
+            {
+                "name": "contactName1",
+                "phone": 9840571788
+            },
+            {
+                "name": "contactName2",
+                "phone": 9840571787
+            }
+        ]
+    },
+    "ram": {
+        "contacts": []
+    },
+    "khan": {
+        "contacts": [
+            {
+                "name": "kumar",
+                "phone": "8363"
+            }
+        ]
+    },
+    "mohan": {
+        "contacts": [
+            {
+                "name": "mani2",
+                "phone": "mani2"
+            },
+            {
+                "name": "mani3",
+                "phone": "mani3"
+            },
+            {
+                "name": "mani4",
+                "phone": "mani4"
+            },
+            {
+                "name": "mani5",
+                "phone": "mani5"
+            }
+        ]
+    }
+}
