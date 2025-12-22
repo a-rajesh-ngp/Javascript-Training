@@ -86,4 +86,25 @@ export default class Contacts {
             console.log(`[Contacts.removeContacts] Error: ` + e.message);
         }
     }
+
+    async viewContacts(username) {
+        try {
+            let contacts = await this.getContacts();
+
+            if (!contacts[username]) {
+                throw new Error("No contacts found for you. Please add contact.");
+            }
+
+            const userContacts = contacts[username].contacts;
+
+            if (userContacts.length===0) {
+                return "No contacts found for you. Please add contact."
+            }
+
+            return userContacts;
+
+        } catch(e) {
+            console.log(`[Contacts.viewContacts] Error: ` + e.message);
+        }
+    }
 }

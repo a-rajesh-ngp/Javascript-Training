@@ -37,6 +37,10 @@
         {
             "username": "lilly",
             "password": "lilly123"
+        },
+        {
+            "username": "prithvi",
+            "password": "prithvi123"
         }
     ]
 }

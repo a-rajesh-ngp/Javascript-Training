@@ -221,5 +221,4 @@ fetchData();
 
 //without new keyword, err:- Promise constructor cannot be invoked without 'new'
 //needs new to create new object and returns it
-const p = new Promise((resolve, reject) => {   resolve("done");
-});
+
